@@ -1,4 +1,4 @@
-<h1 align="center">neaxtndev:</h1>
+<h1 align="center">evanescent:</h1>
 <h3 align="center">fuck frontend / fuck vibecoding / fuck larp</h3>
 
 ## skills:
